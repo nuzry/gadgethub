@@ -1,0 +1,107 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.iml
+
+# Test Results
+TestResults/
+
+# NuGet
+*.nupkg
+*.snupkg
+*.nupkg.metadata
+.nuget/
+packages/
+.nuget/packages/
+*.nuget.props
+*.nuget.targets
+
+# Entity Framework
+*.db
+*.db-shm
+*.db-wal
+Migrations/
+
+# Node modules and npm
+gadgethub.client/node_modules/
+gadgethub.client/npm-debug.log*
+gadgethub.client/yarn-debug.log*
+gadgethub.client/yarn-error.log*
+gadgethub.client/pnpm-debug.log*
+gadgethub.client/.pnpm-store/
+
+# Vite
+gadgethub.client/dist/
+gadgethub.client/.vite/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+appsettings.Development.json
+appsettings.Production.json
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# IDE temporary files
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+.pydevproject
+.node_repl_history
+.vscode-codeql
+.history/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.class
+*.pdb
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.vcxproj.filters
+
+# Build tools
+.gradle/
+build/
+
+# Misc
+*.orig
+.tmp/
+.cache/
+dist/
